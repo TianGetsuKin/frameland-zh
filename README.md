@@ -36,3 +36,5 @@
 免费汉化，翻译与校对有 AI 参与。
 
 [Small Bugfix Update · 2025-12-05](https://store.steampowered.com/news/app/2137750/view/509598976349046265) · [校验值](https://github.com/TianGetsuKin/frameland-zh/releases/download/r498/SHA256SUMS.txt)
+
+[参与校对 · 汉化译稿与构建方法](maintenance/README.md)
